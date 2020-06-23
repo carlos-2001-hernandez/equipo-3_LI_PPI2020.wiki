@@ -4,7 +4,7 @@
 
 # Declaración de la situación del problema
 
-# ## Dificultad para hallar casas disponibles en los barrios de estrato 1 y 2. La falta de tiempo y la ubicación de las casas,implica retrasos significativos para las personas que tiene que desocupar rápido y resulta necesario desplazarse a barrios desconocidos a buscar casas de precios mas altos que no se acomodan a sus ingresos.
+## Dificultad para hallar casas disponibles en los barrios de estrato 1 y 2. La falta de tiempo y la ubicación de las casas,implica retrasos significativos para las personas que tiene que desocupar rápido y resulta necesario desplazarse a barrios desconocidos a buscar casas de precios mas altos que no se acomodan a sus ingresos.
 
 # Identificación de los interesados
 
