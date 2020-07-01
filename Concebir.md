@@ -17,8 +17,5 @@
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106004543_736996930402299_8793787206374581745_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_oc=AQlmnu8kAgtIMFrptISV6xbamHgPGb_IWjJkMOYHqlrnuDgamgbMgUII5Kqz3w3XduY&_nc_ht=scontent.feoh1-1.fna&oh=f6ec68fd55a98a17c48ddc0b50a970d0&oe=5F18A254)
 # Validación con al menos 5 usuarios
 ###  En progreso
-# Pitch de identificación de problemas a resolver (22/Jun-26/Jun):
-# Informe: Declaración de el problema e identificación de la solución
-# Módulos responsables: IR
 
 
