@@ -1,4 +1,4 @@
-# C.D.A C13
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/107287909_4190105601064575_731129269482325019_n.png?_nc_cat=105&_nc_sid=b96e70&_nc_eui2=AeGlZkjoTSarAXmtjF_4RlCwhLWXhQb5622EtZeFBvnrbed6g66ny-WFMm5XFOBUW-6hAhu3zsgrxqoccdUV9Vjc&_nc_oc=AQnIxQIKAqT4ae_lD0skJxqotw07piouhOU03M1yLZemNeS4Of0lfPHnQaiGNHIWh-Y&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=c8bdaebb69ab2e05edebfa5afea98071&oe=5F27C751)
 
 # Diagrama espina de pescados
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106295390_283873059325612_3330631819268743024_n.png?_nc_cat=108&_nc_sid=b96e70&_nc_oc=AQkUT5HWJIm3jq52VI02WrCZlVI-5DiaRQ_-PBEZz8XPyPrNe1INv3myh92sQrBnsow&_nc_ht=scontent.feoh1-1.fna&oh=6d8052223135982185a659310fc809cd&oe=5F185A89)
