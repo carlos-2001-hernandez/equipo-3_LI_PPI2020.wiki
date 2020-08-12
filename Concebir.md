@@ -16,6 +16,10 @@
 ## Es un servicio para las personas de la comuna 13 sector 20 de julio que desean buscar vivienda de manera fácil y rápida se llama C.D.A C13 y es una plataforma web que permitirá buscar y escoger comodidades de acuerdo a las necesidades  de las familias. A diferencia de las agencias de arrendamiento que solo están en estratos altos nosotros nos enfocaremos en sectores de estrato bajo nuestro producto ayudara a familias a buscar vivienda en cualquier ubicación del sector de forma rápida
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106004543_736996930402299_8793787206374581745_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_oc=AQlmnu8kAgtIMFrptISV6xbamHgPGb_IWjJkMOYHqlrnuDgamgbMgUII5Kqz3w3XduY&_nc_ht=scontent.feoh1-1.fna&oh=f6ec68fd55a98a17c48ddc0b50a970d0&oe=5F18A254)
 # Validación con al menos 5 usuarios
-###  En progreso
+## 1. Marta Gaviria
+## 2. Genivora Madrid 
+## 3. Andrés Marin
+## 4. Andres Gonzalez
+## 5. Mirianta guerrero  
 
 
