@@ -1,14 +1,4 @@
-Primera versión del producto mínimo viable 
-- Implementación de el frontend de las funcionalidades que definen la propuesta de valor de la solución (utilizando ReactJS)
--Diseño de la base de datos con al menos tes entidades 
--Definición de los servicios del backend que se debe implementar de acuerdo con las reglas de negocio.
--Diseño de la arquitectura de la solución
--Planeación de los siguientes tres sprints (cada uno con una duración de una semana)
+# MODELO DE IDENTIDAD RELACION 
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120529863_663828574547770_6570476842093044677_n.png?_nc_cat=110&_nc_sid=ae9488&_nc_eui2=AeGY6kbAniA6Qummf8NeGbh8Y9twMBwU16Bj23AwHBTXoD73IBfM9hBHnqXqoI-S9FXCj9pRgv4mUaXwvilK2ql4&_nc_ohc=SZwZoeTZFR4AX9SrNBT&_nc_ht=scontent.feoh1-1.fna&oh=21df8aee9af392516c640e1b2ea50e97&oe=5F99A775)
 
-Segunda versión del producto mínimo viable 
--Construcción de la BD.
--Implementación de los servicios del backend y consumo de estos en el fronend. 
-- Desarrollo de pruebas de entrada de datos y funcionalidades.
--Definición de las actividades pendientes de desarrollo 
--Planeación de los siguientes tres sprints 
-Informe: Documentación de requisitos (segun la metodologia seleccionada), diagrama de BD,reglas de negocio (estructuras algorítmicas) arquitectura de la solución de los siguientes tres sprints. 
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120454972_648975152691260_5898286426401310044_n.png?_nc_cat=106&_nc_sid=ae9488&_nc_eui2=AeH-dswMFbzyBwUZIRhlk5UsXhCsyCvArJVeEKzIK8Csld68XkS9CEGzNuME3OuHj_xDUSApXBFD66K2Jf3D52US&_nc_ohc=NRNNf_7Bvt0AX_PmQY8&_nc_ht=scontent.feoh1-1.fna&oh=13a89a65849f6b08c3e8c35709d7159c&oe=5F9A51B4)
