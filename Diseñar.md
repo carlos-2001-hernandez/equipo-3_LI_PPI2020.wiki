@@ -1,4 +1,4 @@
-# Prototipo de baja fidelidad
+# Prototipo de alta fidelidad
 https://marvelapp.com/prototype/8h6j443
 # Historia de usuario y criterios de aceptación
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-0/p280x280/117654960_301489114291021_3356979677760604621_n.png?_nc_cat=106&_nc_sid=b96e70&_nc_eui2=AeFhTqUEzWqb7nrRmL8K4iojGV1x6ZakWugZXXHplqRa6At-fQwBYbVY4gmsTwiU6cN-b1DTLdHzT61akcmpoKP0&_nc_ohc=GXukzqAylpgAX9eAUDF&_nc_ht=scontent.feoh1-1.fna&oh=dba5ecbce89110a244fe564c804a0390&oe=5F596E04)
