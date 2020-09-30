@@ -1,5 +1,5 @@
 # ![](https://scontent.xx.fbcdn.net/v/t1.15752-9/107103312_3062354647194023_3394095219650023397_n.png?_nc_cat=106&_nc_sid=b96e70&_nc_eui2=AeGKcETXq5Ip6Qp4KMTh07ScmA_PlhHb53KYD8-WEdvncu3IvC7MbYSoNOMhVwSQ-rnu_3H-9s7JdsTz2rronE-e&_nc_ohc=PzW32tamoHMAX-yINTE&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=3304770514aa312a881a38226e6ed243&oe=5F5AAD6F)
-# Diagrama espina de pescados
+# DIAGRAMA E.PESCADO 
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106295390_283873059325612_3330631819268743024_n.png?_nc_cat=108&_nc_sid=b96e70&_nc_ohc=aAOglwBHVPAAX9VyK9B&_nc_ht=scontent.feoh1-1.fna&oh=59a1372109d938694b8cfc03616b7388&oe=5F5B9709)
 
 # DECLARACION DE LA SITUCION PROBLEMA 
