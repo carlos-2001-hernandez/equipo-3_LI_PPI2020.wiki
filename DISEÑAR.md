@@ -1,6 +1,6 @@
 # PROTOTIPO DE ALTA FIDELIDAD
 https://marvelapp.com/prototype/8h6j443
-# Historia de usuario y criterios de aceptación
+# HISTORIA DE USUARIO Y CRITERIO DE ACEPTACION
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-0/p280x280/117654960_301489114291021_3356979677760604621_n.png?_nc_cat=106&_nc_sid=b96e70&_nc_eui2=AeFhTqUEzWqb7nrRmL8K4iojGV1x6ZakWugZXXHplqRa6At-fQwBYbVY4gmsTwiU6cN-b1DTLdHzT61akcmpoKP0&_nc_ohc=GXukzqAylpgAX9eAUDF&_nc_ht=scontent.feoh1-1.fna&oh=dba5ecbce89110a244fe564c804a0390&oe=5F596E04)
 # MAP.HISTORIAS DE USUARIO
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/117596389_888343331688423_5912875961084289814_n.png?_nc_cat=109&_nc_sid=b96e70&_nc_ohc=c2hGnjj84EsAX8QN48a&_nc_ht=scontent.feoh1-1.fna&oh=8507cde1952deb36b4b0dd732d2f5aec&oe=5F5B52E2)
