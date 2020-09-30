@@ -3,3 +3,16 @@
 
 # MODELO LOGICO
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120454972_648975152691260_5898286426401310044_n.png?_nc_cat=106&_nc_sid=ae9488&_nc_eui2=AeH-dswMFbzyBwUZIRhlk5UsXhCsyCvArJVeEKzIK8Csld68XkS9CEGzNuME3OuHj_xDUSApXBFD66K2Jf3D52US&_nc_ohc=NRNNf_7Bvt0AX_PmQY8&_nc_ht=scontent.feoh1-1.fna&oh=13a89a65849f6b08c3e8c35709d7159c&oe=5F9A51B4)
+
+# INVENTARIO DE SRVICIOS BACKEND 
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120405217_2823450141222998_955981249283226906_n.png?_nc_cat=106&_nc_sid=ae9488&_nc_eui2=AeGShotTFRX9Q0pAOqaLC2wfrVRamfie5patVFqZ-J7mliD4kThkhUUtr7srI1SEZKw_aMmwgK20Vyp_4SffMekT&_nc_ohc=XA-2UX0wRz8AX_iX6Tu&_nc_ht=scontent.feoh1-1.fna&oh=bfc81d0b50ae8c680f28476113cf3e94&oe=5F99E767)
+
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120389723_362508665120549_5729994684121118571_n.png?_nc_cat=111&_nc_sid=ae9488&_nc_eui2=AeGcmQkv0HJR4TSR3XNC7VGMp03dOcUDU62nTd05xQNTrVRLr6HdzFznv_cYBYu96Cm2qJbzbfuzD18fvLH2TLBD&_nc_ohc=brypo5TW3EYAX_SCEjN&_nc_ht=scontent.feoh1-1.fna&oh=923d82c0c151e6d301758d225cd5db67&oe=5F9822E8)
+
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120503231_767431780762834_8844305564078564334_n.png?_nc_cat=109&_nc_sid=ae9488&_nc_eui2=AeEBbzmXdVZtTzu9eJc5JP2i9kGAx-FYnzv2QYDH4VifOw-4zgp22Np-B9RWlrA__AZHE9mG14lYN6k6O_9pLbzO&_nc_ohc=QgsIqwfbO4oAX83dnSX&_nc_ht=scontent.feoh1-1.fna&oh=81bcfe6a7a71e6d7fb0a1fcb5861f0de&oe=5F98AC99)
+
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120448592_332617398025374_7974262962817882000_n.png?_nc_cat=104&_nc_sid=ae9488&_nc_eui2=AeEX7hxmGz_zobrvSGjPqhGBcgTFnc3K9HNyBMWdzcr0cz516AHKIQ-HJWZW3EJzSuBysxpAZHdtEC_6t_tAIPtr&_nc_ohc=8mGaJqLBm8AAX_HVLli&_nc_ht=scontent.feoh1-1.fna&oh=a18e6d0a48de553093dc53dabd081bfb&oe=5F97C700)
+
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120376775_271082933936905_5595616519335115364_n.png?_nc_cat=104&_nc_sid=ae9488&_nc_eui2=AeH4JwqShGBzhILbnMPnW0_R3k2SfJM2NYreTZJ8kzY1is3ydNo4f86RMnF1DTW5KXeaLQliZtuWhGBvaFYbwc3s&_nc_ohc=Tu1l2emMDt8AX9YoeQC&_nc_ht=scontent.feoh1-1.fna&oh=4777cf94c14ffbcdd785c4b3f8d8d78a&oe=5F9B28C2)
+
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120553804_1276742802658876_8024526790186182197_n.png?_nc_cat=104&_nc_sid=ae9488&_nc_eui2=AeHtJYKoT6B7YghO7X9DhTChz8138Gh1g7PPzXfwaHWDs3_LfzuqgXiRT4aQkm5xffH718gWaNtoxuVg19u0hlS0&_nc_ohc=topTONXAHbAAX--Rp7Q&_nc_ht=scontent.feoh1-1.fna&oh=33885dbfbf0a7835c8079be477197ef1&oe=5F9AE2AA)
