@@ -2,19 +2,20 @@
 # Diagrama espina de pescados
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106295390_283873059325612_3330631819268743024_n.png?_nc_cat=108&_nc_sid=b96e70&_nc_ohc=aAOglwBHVPAAX9VyK9B&_nc_ht=scontent.feoh1-1.fna&oh=59a1372109d938694b8cfc03616b7388&oe=5F5B9709)
 
-# Declaración de la situación del problema
+# DECLARACION DE LA SITUCION PROBLEMA 
 
 ## Dificultad para hallar casas disponibles en los barrios de estrato 1 y 2. La falta de tiempo y la ubicación de las casas,implica retrasos significativos para las personas que tiene que desocupar rápido y resulta necesario desplazarse a barrios desconocidos a buscar casas de precios mas altos que no se acomodan a sus ingresos.
 
-# Identificación de los interesados
+# IDENTIFICACION DE INTERESADOS 
 
 ## Usuarios
 ## Arrendatarios
 ## Comunidad
-# Visión del producto
+
+# VISION DEL PRODUCTO 
 ## Es un servicio para las personas de la comuna 13 sector 20 de julio que desean buscar vivienda de manera fácil y rápida se llama C.D.A C13 y es una plataforma web que permitirá buscar y escoger comodidades de acuerdo a las necesidades  de las familias. A diferencia de las agencias de arrendamiento que solo están en estratos altos nosotros nos enfocaremos en sectores de estrato bajo nuestro producto ayudara a familias a buscar vivienda en cualquier ubicación del sector de forma rápida
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106004543_736996930402299_8793787206374581745_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_ohc=Ekh2dytMorQAX-dDTua&_nc_ht=scontent.feoh1-1.fna&oh=0724ac74bbbeb6bd96468ef04a7beddd&oe=5F57EA54)
-# Validación con al menos 5 usuarios
+# VALIDACION DE AL MENOS 5 USUARIOS 
 ## 1. Marta Gaviria
 ## 2. Genivora Madrid 
 ## 3. Andrés Marin
