@@ -2,7 +2,7 @@
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120529863_663828574547770_6570476842093044677_n.png?_nc_cat=110&_nc_sid=ae9488&_nc_eui2=AeGY6kbAniA6Qummf8NeGbh8Y9twMBwU16Bj23AwHBTXoD73IBfM9hBHnqXqoI-S9FXCj9pRgv4mUaXwvilK2ql4&_nc_ohc=SZwZoeTZFR4AX9SrNBT&_nc_ht=scontent.feoh1-1.fna&oh=21df8aee9af392516c640e1b2ea50e97&oe=5F99A775)
 
 # MODELO LOGICO
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120454972_648975152691260_5898286426401310044_n.png?_nc_cat=106&_nc_sid=ae9488&_nc_eui2=AeH-dswMFbzyBwUZIRhlk5UsXhCsyCvArJVeEKzIK8Csld68XkS9CEGzNuME3OuHj_xDUSApXBFD66K2Jf3D52US&_nc_ohc=NRNNf_7Bvt0AX_PmQY8&_nc_ht=scontent.feoh1-1.fna&oh=13a89a65849f6b08c3e8c35709d7159c&oe=5F9A51B4)
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/123735598_969088736932086_2449469287949039712_n.png?_nc_cat=105&ccb=2&_nc_sid=ae9488&_nc_eui2=AeGcJje1ybCGFrGyPIDGDj3DlKyn1XxLiCCUrKfVfEuIIJ5WAG55vIPWVhV0tgRe_Rm5qqTU1s4Lr_rwbkXMF1FX&_nc_ohc=39bmXymUvv0AX_VoL1Y&_nc_ht=scontent.feoh1-1.fna&oh=7989e056bfa222e7a303e8bae4473da6&oe=5FC963B2)
 
 # INVENTARIO DE SERVICIOS BACKEND 
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120405217_2823450141222998_955981249283226906_n.png?_nc_cat=106&_nc_sid=ae9488&_nc_eui2=AeGShotTFRX9Q0pAOqaLC2wfrVRamfie5patVFqZ-J7mliD4kThkhUUtr7srI1SEZKw_aMmwgK20Vyp_4SffMekT&_nc_ohc=XA-2UX0wRz8AX_iX6Tu&_nc_ht=scontent.feoh1-1.fna&oh=bfc81d0b50ae8c680f28476113cf3e94&oe=5F99E767)
@@ -15,9 +15,11 @@
 
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120376775_271082933936905_5595616519335115364_n.png?_nc_cat=104&_nc_sid=ae9488&_nc_eui2=AeH4JwqShGBzhILbnMPnW0_R3k2SfJM2NYreTZJ8kzY1is3ydNo4f86RMnF1DTW5KXeaLQliZtuWhGBvaFYbwc3s&_nc_ohc=Tu1l2emMDt8AX9YoeQC&_nc_ht=scontent.feoh1-1.fna&oh=4777cf94c14ffbcdd785c4b3f8d8d78a&oe=5F9B28C2)
 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120553804_1276742802658876_8024526790186182197_n.png?_nc_cat=104&_nc_sid=ae9488&_nc_eui2=AeHtJYKoT6B7YghO7X9DhTChz8138Gh1g7PPzXfwaHWDs3_LfzuqgXiRT4aQkm5xffH718gWaNtoxuVg19u0hlS0&_nc_ohc=topTONXAHbAAX--Rp7Q&_nc_ht=scontent.feoh1-1.fna&oh=33885dbfbf0a7835c8079be477197ef1&oe=5F9AE2AA)
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/123726529_1291647921197934_1486963122585142849_n.png?_nc_cat=109&ccb=2&_nc_sid=ae9488&_nc_eui2=AeHNQo3IqdfRtwz29EPdQWsss29gwEIOzDSzb2DAQg7MNGkamJNcxn9Fe8l5tB0xFwXAwtZczQP1EKa7l11WsSDL&_nc_ohc=8-_DSRrZzN4AX__PhTk&_nc_ht=scontent.feoh1-1.fna&oh=12e15db7a624124346bafa1c525f4251&oe=5FC6AF0B)
 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/121773431_1228486364188723_1036306096578486629_n.png?_nc_cat=109&_nc_sid=ae9488&_nc_eui2=AeFLb3pzcEF8PEoUA57eo5oM1tIdlkbfCXbW0h2WRt8JdgA4ZDt3LVJcSed466rapxbgpGEpD7Hx3LDEsfLNe3pW&_nc_ohc=nVtCvPc20HAAX9Uv73u&_nc_ht=scontent.feoh1-1.fna&oh=16bc66240b6cb57824504da9ff3dfc71&oe=5FAD69A9)
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/123768507_959060981289848_5089637926266082600_n.png?_nc_cat=110&ccb=2&_nc_sid=ae9488&_nc_eui2=AeFOgD7p3X2zhZUA9-WnanqH5rHeMLMUzFzmsd4wsxTMXNWMFSZEw7FBQy3L9e7szzy86K7OCowZ3XL1oumQERYD&_nc_ohc=2Wa-1p_T_oMAX904Kpq&_nc_ht=scontent.feoh1-1.fna&oh=6b22311fafb1ade8202597b286da33a6&oe=5FC60BDB)
+
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/123722170_771715366709147_2773531872368710744_n.png?_nc_cat=111&ccb=2&_nc_sid=ae9488&_nc_eui2=AeE75Tp4LVMnJ1dbe_HbW6WsZEXrO9Jgn7JkRes70mCfsgxwW1tjy6r3J1bnLKXScthaLO1E4nVBD8ygTUUUlTKa&_nc_ohc=9t5rCGYmYboAX-kGB14&_nc_oc=AQlSYq035a48azrDBRZD1RaSX1TBfz3DPqE2__aLGg14rF9BsDiwqF3XpyMnQYEZKOg&_nc_ht=scontent.feoh1-1.fna&oh=984e2515f4e4f2788eddd3e1caffc987&oe=5FC7CBB1)
 
 ![](https://scontent.xx.fbcdn.net/v/t1.15752-0/p280x280/122195349_690332324929688_5244596467158061918_n.jpg?_nc_cat=107&_nc_sid=ae9488&_nc_eui2=AeH-gFMtlb-9xN5swi3jgbE2hQ0nzIf6jDiFDSfMh_qMOP4x_EYUntcuZVkLz0cw2CXi3K2A6_u7SiIEMfKLH6LT&_nc_ohc=fdfpnXYf_A8AX8bQsz_&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&tp=6&oh=6529b7472dd43cfc259fb2ec89d4c489&oe=5FB2D1EC)
 
