@@ -1,5 +1,5 @@
 # MODELO DE IDENTIDAD RELACION 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120529863_663828574547770_6570476842093044677_n.png?_nc_cat=110&_nc_sid=ae9488&_nc_eui2=AeGY6kbAniA6Qummf8NeGbh8Y9twMBwU16Bj23AwHBTXoD73IBfM9hBHnqXqoI-S9FXCj9pRgv4mUaXwvilK2ql4&_nc_ohc=SZwZoeTZFR4AX9SrNBT&_nc_ht=scontent.feoh1-1.fna&oh=21df8aee9af392516c640e1b2ea50e97&oe=5F99A775)
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/120529863_663828574547770_6570476842093044677_n.png?_nc_cat=110&ccb=2&_nc_sid=ae9488&_nc_eui2=AeGY6kbAniA6Qummf8NeGbh8Y9twMBwU16Bj23AwHBTXoD73IBfM9hBHnqXqoI-S9FXCj9pRgv4mUaXwvilK2ql4&_nc_ohc=hnf1Pjklh7gAX-x4aUG&_nc_ht=scontent.feoh1-1.fna&oh=1b7698370b0cdcafd752337023d4ce7a&oe=5FE4CCF5)
 
 # MODELO LOGICO
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/123735598_969088736932086_2449469287949039712_n.png?_nc_cat=105&ccb=2&_nc_sid=ae9488&_nc_eui2=AeGcJje1ybCGFrGyPIDGDj3DlKyn1XxLiCCUrKfVfEuIIJ5WAG55vIPWVhV0tgRe_Rm5qqTU1s4Lr_rwbkXMF1FX&_nc_ohc=39bmXymUvv0AX_VoL1Y&_nc_ht=scontent.feoh1-1.fna&oh=7989e056bfa222e7a303e8bae4473da6&oe=5FC963B2)
